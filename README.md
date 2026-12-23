@@ -5,7 +5,10 @@
 Passionate about SQL, Python, BI Dashboards, A/B Testing and data-driven decision making. 
 
 ### About Me 
-My professional path started in international trade and logistics, where I worked extensively with large datasets in Excel and developed automation tools to optimize reporting and documentation workflows. Over time, I became increasingly interested in deeper analytical methods and modern tools for working with data. This led me to study SQL, Python, and BI systems on my own, expanding my experience beyond operational analytics. I have also completed the SQL Simulator and am now finishing the Data Analyst Simulator program at [Karpov.Courses](https://karpov.courses), where I build analytical pipelines, evaluate product metrics, and create dashboards that transform raw data into actionable insights.
+I'm a Data Analyst with over eight years of experience in international trade and import operations. My work involved financial calculations, data validation, reporting and process automation using Excel. Over time, my interest in working with data led me to pursue a career in analytics.
+I completed the SQL Simulator, Data Analyst Simulator and Advanced Tableau courses at Karpov.Courses. Through both training and client projects, I gained hands-on experience with SQL, Python, BI tools, A/B testing, product metrics and data automation.
+I'm particularly interested in product and marketing analytics, data visualization and the practical use of AI. I enjoy exploring new technologies, building analytical tools and finding ways to simplify complex tasks through automation.
+This GitHub profile brings together my work in data analysis, statistical testing, reporting and automation.
 
 ### ⚙️ Tech Stack  
 
